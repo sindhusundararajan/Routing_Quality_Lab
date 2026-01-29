@@ -1,0 +1,13 @@
+﻿__pycache__/
+*.pyc
+data/roadNet-CA.txt
+data/roadNet-CA.txt.gz
+data/extract.py
+results/
+notebooks/.ipynb_checkpoints/
+.DS_Store
+env/
+.venv/
+*.egg-info/
+dist/
+build/
